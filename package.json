@@ -1,0 +1,54 @@
+{
+  "name": "metafacture-mcp",
+  "version": "1.0.3.2",
+  "description": "MetaFacture MCP server: drives SINSEGYE MetaFacture (CODESYS V3.5 SP18 based) through its ScriptEngine with a persistent, visible IDE instance. Inspired by Codesys-MCP-Master (MIT).",
+  "main": "dist/server.js",
+  "bin": {
+    "metafacture-mcp": "dist/bin.js"
+  },
+  "files": [
+    "dist/",
+    "mf-cli.cjs",
+    "MetaFactureMCP.cmd",
+    "SKILL.md",
+    "工具说明.md",
+    "使用说明.txt",
+    "README.md",
+    "README-分发版.md",
+    "CHANGELOG.md",
+    "VERSIONING.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && node tools/postbuild.cjs",
+    "test": "vitest --run",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/bin.js"
+  },
+  "keywords": [
+    "metafacture",
+    "sinsegye",
+    "codesys",
+    "mcp",
+    "plc",
+    "iec61131-3",
+    "automation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "commander": "^11.1.0",
+    "uuid": "^9.0.0",
+    "zod": "^3.24.3",
+    "zod4": "npm:zod@^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.14",
+    "@types/uuid": "^9.0.8",
+    "typescript": "~5.5.4",
+    "vitest": "^1.6.1"
+  }
+}

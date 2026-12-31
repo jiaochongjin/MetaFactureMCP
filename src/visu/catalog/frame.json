@@ -1,0 +1,16 @@
+{
+  "type": "frame",
+  "visualElementTypeName": "VisuFbFrame",
+  "screen": "VisuElem3DPath.ControlPanel",
+  "golden_template": "frame.xml.tmpl",
+  "builtin": true,
+  "params": [
+    {
+      "name": "vc",
+      "member_id": 850776853,
+      "iec_type": "VisuStruct3DControl",
+      "default": "",
+      "description": "Frame 接口参数（示例：ControlPanel 的 vc 结构体变量）"
+    }
+  ]
+}

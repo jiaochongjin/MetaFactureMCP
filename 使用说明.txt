@@ -1,0 +1,12 @@
+MetaFacture MCP 便携工具包 — 无需安装
+====================================
+
+使用方法（只有一步）：
+把整个文件夹解压后，直接把文件夹路径交给豆包或其他能执行命令的 AI，说：
+
+  “读取 <解压目录>\SKILL.md，按里面的说明用 MetaFacture MCP 操作 MetaFacture 工程，工程路径是 D:\work\Demo.approj”
+
+AI 会读取同目录的 SKILL.md，并通过 MetaFactureMCP.cmd 自动调用全部 MCP 工具。
+不需要双击安装脚本，不需要改 MCP 客户端配置，不需要另外安装 Node.js。
+调用会自动启用后台常驻加速进程（首次约 0.7 秒，之后单次约 0.1–0.2 秒）；批量写程序可用 batch 工具。
+前提：电脑已安装 MetaFacture；首次自动启动 MetaFacture 时若弹出 UAC，点一次“是”。
