@@ -1,15 +1,1 @@
-import sys, scriptengine as script_engine, os, traceback
-
-try:
-    print("DEBUG: clean_all script: Project='%s'" % PROJECT_FILE_PATH)
-    primary_project = ensure_project_open(PROJECT_FILE_PATH)
-
-    primary_project.clean_all()
-    print("SCRIPT_SUCCESS: Clean All executed (compile info removed for all applications).")
-    sys.exit(0)
-except Exception as e:
-    detailed_error = traceback.format_exc()
-    error_message = "Error running Clean All for %s: %s\n%s" % (PROJECT_FILE_PATH, e, detailed_error)
-    print(error_message)
-    print("SCRIPT_ERROR: %s" % error_message)
-    sys.exit(1)
+aW1wb3J0IHN5cywgc2NyaXB0ZW5naW5lIGFzIHNjcmlwdF9lbmdpbmUsIG9zLCB0cmFjZWJhY2sKCnRyeToKICAgIHByaW50KCJERUJVRzogY2xlYW5fYWxsIHNjcmlwdDogUHJvamVjdD0nJXMnIiAlIFBST0pFQ1RfRklMRV9QQVRIKQogICAgcHJpbWFyeV9wcm9qZWN0ID0gZW5zdXJlX3Byb2plY3Rfb3BlbihQUk9KRUNUX0ZJTEVfUEFUSCkKCiAgICBwcmltYXJ5X3Byb2plY3QuY2xlYW5fYWxsKCkKICAgIHByaW50KCJTQ1JJUFRfU1VDQ0VTUzogQ2xlYW4gQWxsIGV4ZWN1dGVkIChjb21waWxlIGluZm8gcmVtb3ZlZCBmb3IgYWxsIGFwcGxpY2F0aW9ucykuIikKICAgIHN5cy5leGl0KDApCmV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgIGRldGFpbGVkX2Vycm9yID0gdHJhY2ViYWNrLmZvcm1hdF9leGMoKQogICAgZXJyb3JfbWVzc2FnZSA9ICJFcnJvciBydW5uaW5nIENsZWFuIEFsbCBmb3IgJXM6ICVzXG4lcyIgJSAoUFJPSkVDVF9GSUxFX1BBVEgsIGUsIGRldGFpbGVkX2Vycm9yKQogICAgcHJpbnQoZXJyb3JfbWVzc2FnZSkKICAgIHByaW50KCJTQ1JJUFRfRVJST1I6ICVzIiAlIGVycm9yX21lc3NhZ2UpCiAgICBzeXMuZXhpdCgxKQo=

@@ -1,4 +1,1 @@
-@echo off
-setlocal
-"%~dp0runtime\node.exe" "%~dp0mf-cli.cjs" %*
-exit /b %ERRORLEVEL%
+QGVjaG8gb2ZmCnNldGxvY2FsCiIlfmRwMHJ1bnRpbWVcbm9kZS5leGUiICIlfmRwMG1mLWNsaS5janMiICUqCmV4aXQgL2IgJUVSUk9STEVWRUwlCg==

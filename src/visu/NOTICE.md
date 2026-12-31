@@ -1,9 +1,1 @@
-# Visu 原生模板来源说明
-
-`templates/` 与 `catalog/` 下的 CODESYS Visualization 原生 XML 模板和元件成员表来自开源项目：
-
-- 项目：`ArthurkaX/cds-text-sync`
-- 路径：`products/codesys-agent/src/Cts.Agent.Core/Visu/Templates` 与 `.../Visu/catalog`
-- 许可：MIT License
-
-仅作为 MetaFacture（CODESYS V3.5 SP18 内核）原生 `.export` 生成器的格式参考与模板素材。
+IyBWaXN1IOWOn+eUn+aooeadv+adpea6kOivtOaYjgoKYHRlbXBsYXRlcy9gIOS4jiBgY2F0YWxvZy9gIOS4i+eahCBDT0RFU1lTIFZpc3VhbGl6YXRpb24g5Y6f55SfIFhNTCDmqKHmnb/lkozlhYPku7bmiJDlkZjooajmnaXoh6rlvIDmupDpobnnm67vvJoKCi0g6aG555uu77yaYEFydGh1cmthWC9jZHMtdGV4dC1zeW5jYAotIOi3r+W+hO+8mmBwcm9kdWN0cy9jb2Rlc3lzLWFnZW50L3NyYy9DdHMuQWdlbnQuQ29yZS9WaXN1L1RlbXBsYXRlc2Ag5LiOIGAuLi4vVmlzdS9jYXRhbG9nYAotIOiuuOWPr++8mk1JVCBMaWNlbnNlCgrku4XkvZzkuLogTWV0YUZhY3R1cmXvvIhDT0RFU1lTIFYzLjUgU1AxOCDlhoXmoLjvvInljp/nlJ8gYC5leHBvcnRgIOeUn+aIkOWZqOeahOagvOW8j+WPguiAg+S4juaooeadv+e0oOadkOOAgg==

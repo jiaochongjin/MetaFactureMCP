@@ -1,16 +1,1 @@
-{
-  "type": "frame",
-  "visualElementTypeName": "VisuFbFrame",
-  "screen": "VisuElem3DPath.ControlPanel",
-  "golden_template": "frame.xml.tmpl",
-  "builtin": true,
-  "params": [
-    {
-      "name": "vc",
-      "member_id": 850776853,
-      "iec_type": "VisuStruct3DControl",
-      "default": "",
-      "description": "Frame 接口参数（示例：ControlPanel 的 vc 结构体变量）"
-    }
-  ]
-}
+ewogICJ0eXBlIjogImZyYW1lIiwKICAidmlzdWFsRWxlbWVudFR5cGVOYW1lIjogIlZpc3VGYkZyYW1lIiwKICAic2NyZWVuIjogIlZpc3VFbGVtM0RQYXRoLkNvbnRyb2xQYW5lbCIsCiAgImdvbGRlbl90ZW1wbGF0ZSI6ICJmcmFtZS54bWwudG1wbCIsCiAgImJ1aWx0aW4iOiB0cnVlLAogICJwYXJhbXMiOiBbCiAgICB7CiAgICAgICJuYW1lIjogInZjIiwKICAgICAgIm1lbWJlcl9pZCI6IDg1MDc3Njg1MywKICAgICAgImllY190eXBlIjogIlZpc3VTdHJ1Y3QzRENvbnRyb2wiLAogICAgICAiZGVmYXVsdCI6ICIiLAogICAgICAiZGVzY3JpcHRpb24iOiAiRnJhbWUg5o6l5Y+j5Y+C5pWw77yI56S65L6L77yaQ29udHJvbFBhbmVsIOeahCB2YyDnu5PmnoTkvZPlj5jph4/vvIkiCiAgICB9CiAgXQp9
